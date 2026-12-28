@@ -1,5 +1,7 @@
 # MR. QUANT — The Lab Assistant
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-3478F6.svg)](./LICENSE)
+
 **An Interactive Engineering Laboratory Platform**  
 Created and developed by **Khizar Shaik** (Diploma Student, Electronics & Communication Engineering).
 
@@ -49,6 +51,19 @@ npm test
 - [DEVELOPMENT_PROGRESS.md](./DEVELOPMENT_PROGRESS.md) — Phased implementation log
 - [TESTING_REPORT.md](./TESTING_REPORT.md) — Verification results across engines, routes, build, and browser checks
 - [DOCUMENTATION.md](./DOCUMENTATION.md) — Detailed technical manual, auth setup, offline behavior, and known limitations
+- [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md) — Third-party dependency, font, icon, and asset license notices
+
+---
+
+## License
+
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for full details.
+
+**Copyright (c) 2026 Khizar Shaik**
+
+Under the MIT License, you are free to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the software, including for commercial use, subject to preserving the copyright notice and permission notice in all copies or substantial portions of the software.
+
+Third-party libraries, bundled fonts (`OFL-1.1`), icons (`ISC`), and tooling remain under their own original licenses and are documented in [THIRD_PARTY_LICENSES.md](./THIRD_PARTY_LICENSES.md).
 
 ---
 

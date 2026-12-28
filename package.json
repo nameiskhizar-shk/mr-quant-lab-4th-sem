@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "Mr. Quant — The Lab Assistant: Interactive Electronics & Communication Engineering Laboratory created by Khizar Shaik",
   "author": "Khizar Shaik",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
